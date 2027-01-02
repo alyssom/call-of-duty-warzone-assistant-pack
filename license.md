@@ -201,7 +201,7 @@ Use the green button in the Quick Start section above.
 
 | **Build** | **Date** | **Notes** |
 | --- | --- | --- |
-| 2026.4 | 2027-01-01 | Latest stable, current release |
+| 2026.4 | 2027-01-02 | Latest stable, current release |
 | 2026.3 | earlier | Performance improvements |
 | 2026.2 | earlier | Bug fixes |
 | 2026.1 | earlier | First public build |
@@ -280,6 +280,6 @@ matches and a separate one for private testing.
 
 ---
 
-*call-of-duty-warzone-assistant-pack · Updated 2027-01-01 · Shared under the MIT License*
+*call-of-duty-warzone-assistant-pack · Updated 2027-01-02 · Shared under the MIT License*
 
-<!-- updated 2027-01-01 -->
+<!-- updated 2027-01-02 -->
